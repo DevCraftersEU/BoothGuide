@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.14](https://github.com/DevCraftersEU/BoothGuide/compare/v0.2.13...v0.2.14) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** bump the frontend-minor-and-patch group ([c892b3f](https://github.com/DevCraftersEU/BoothGuide/commit/c892b3fff608ea2a861f46bb047499a755cb2662))
+* **deps:** bump the frontend-minor-and-patch group in /Frontend with 6 updates ([547c241](https://github.com/DevCraftersEU/BoothGuide/commit/547c24161fa97d54c72d666050ea3df4440515a6))
+* **deps:** bump the maven-minor-and-patch group ([1f39734](https://github.com/DevCraftersEU/BoothGuide/commit/1f39734fb9419830244acffd5b31e78cb0064d55))
+* **deps:** bump the maven-minor-and-patch group in /Backend with 2 updates ([486e50b](https://github.com/DevCraftersEU/BoothGuide/commit/486e50b5a38014d5ce954de11defa1aa0660da17))
+
 ## [0.2.13](https://github.com/DevCraftersEU/BoothGuide/compare/v0.2.12...v0.2.13) (2026-11-25)
 
 
